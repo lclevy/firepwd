@@ -437,7 +437,7 @@ final_key = None
 cipher_class = None
 block_size = None
 
-if len(key) == 24 or 32:  # 3DES
+if len(key) in (24, 32):  # 3DES
     print('Using 3DES (32-byte key, truncated to 24)')
     final_key = key[:24]
     cipher_class = DES3
